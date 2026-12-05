@@ -123,15 +123,6 @@ Cybersecurity Diploma · UNAM (2026)</p>
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Carlos Isaac Ramírez Santamaría contribution activity" />
-</picture>
-</p>
-
 <hr />
 
 <table width="100%">
