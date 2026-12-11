@@ -79,14 +79,16 @@ Cybersecurity Diploma · UNAM (2026)</p>
 <h3><a href="https://github.com/charlyrmz/metrobus_ELT_cdmx">Metrobús CDMX ELT</a></h3>
 <p>ELT pipeline for Mexico City's Metrobús daily ridership, July 2005 to October 2026. Extracts raw open data from the city's CKAN API, loads it untouched into DuckDB and transforms it with dbt into a star schema: 1 fact table, 3 dimensions and a monthly aggregate.</p>
 <p>103 data tests and 6 unit tests in dbt, 44 Python tests, SQL linting with sqlfluff. Runs end to end with a single <code>make all</code>, no servers.</p>
-<p><sub>Python · DuckDB · dbt · pytest · GitHub Actions</sub></p>
+<p><img src="https://img.shields.io/badge/FOCUS-ELT%20%7C%20DATA%20MODELING%20%7C%20DBT-161B22?style=for-the-badge&labelColor=0EA5E9" alt="Focus: ELT, data modeling, dbt" /></p>
+<p><img src="https://img.shields.io/github/actions/workflow/status/charlyrmz/metrobus_ELT_cdmx/ci.yml?style=flat&label=CI" alt="CI status" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black" alt="DuckDB" /> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /></p>
 <p><a href="https://github.com/charlyrmz/metrobus_ELT_cdmx">Read the repository →</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/charlyrmz/Proyecto-ETL-CSV-a-BigQuery">Citi Bike ETL to BigQuery</a></h3>
 <p>ETL pipeline that extracts New York's Citi Bike open trip data (CSV), cleans and validates it with pandas and loads it into Google BigQuery. Each stage lives in its own module, so extraction and transformation are tested without a cloud connection.</p>
 <p>Files with an unexpected schema fail loudly instead of loading bad data, and timestamps are converted from New York time to UTC.</p>
-<p><sub>Python · pandas · Google BigQuery · pytest · GitHub Actions</sub></p>
+<p><img src="https://img.shields.io/badge/FOCUS-ETL%20%7C%20CLOUD%20WAREHOUSE-161B22?style=for-the-badge&labelColor=22C55E" alt="Focus: ETL, cloud warehouse" /></p>
+<p><img src="https://img.shields.io/github/actions/workflow/status/charlyrmz/Proyecto-ETL-CSV-a-BigQuery/ci.yml?style=flat&label=CI" alt="CI status" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /></p>
 <p><a href="https://github.com/charlyrmz/Proyecto-ETL-CSV-a-BigQuery">Read the repository →</a></p>
 </td>
 </tr>
@@ -97,17 +99,20 @@ Cybersecurity Diploma · UNAM (2026)</p>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/charlyrmz/weather_etl_cdmx">Weather ETL CDMX</a></h3>
 <p>ETL pipeline that pulls current weather for five zones of Mexico City and its metro area from the OpenWeatherMap API, cleans and normalizes it, and loads it into PostgreSQL running in Docker. Parameterized SQL with psycopg2, plus integration tests against a real PostgreSQL in CI.</p>
-<p><sub>Python · PostgreSQL · Docker · pytest · GitHub Actions</sub></p>
+<p><img src="https://img.shields.io/badge/FOCUS-ETL%20%7C%20POSTGRESQL-161B22?style=for-the-badge&labelColor=F97316" alt="Focus: ETL, PostgreSQL" /></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /></p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/charlyrmz/agent-map-claude">agent-map-claude</a></h3>
 <p>Claude Code mod that adds a live side panel of agentic work: what the orchestrator is doing, which tools it calls, which subagents it launches and the model each one runs on. It also applies model rules when spawning subagents.</p>
-<p><sub>TypeScript · Claude Code mods API · GitHub Actions</sub></p>
+<p><img src="https://img.shields.io/badge/FOCUS-AI%20AGENTS%20%7C%20TOOLING-161B22?style=for-the-badge&labelColor=A855F7" alt="Focus: AI agents, tooling" /></p>
+<p><img src="https://img.shields.io/github/actions/workflow/status/charlyrmz/agent-map-claude/ci.yml?style=flat&label=CI" alt="CI status" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" alt="Claude Code" /></p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/charlyrmz/shrinkit">shrinkit</a></h3>
 <p>Lightweight Python CLI for lossless compression (ZIP, GZIP, TAR) and lossy image reduction (JPEG, WEBP, PNG) through quality and size adjustments, with a space savings report after each run.</p>
-<p><sub>Python · Pillow · pytest · GitHub Actions</sub></p>
+<p><img src="https://img.shields.io/badge/FOCUS-CLI%20%7C%20COMPRESSION-161B22?style=for-the-badge&labelColor=EC4899" alt="Focus: CLI, compression" /></p>
+<p><img src="https://img.shields.io/github/actions/workflow/status/charlyrmz/shrinkit/ci.yml?style=flat&label=CI" alt="CI status" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Pillow-3776AB?style=flat" alt="Pillow" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /></p>
 </td>
 </tr>
 </table>
@@ -122,6 +127,15 @@ Cybersecurity Diploma · UNAM (2026)</p>
 <td width="25%" valign="top"><h3>Learning now</h3><p>Airflow, Spark, Databricks, GCP, AWS</p></td>
 </tr>
 </table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Carlos Isaac Ramírez Santamaría contribution activity" />
+</picture>
+</p>
 
 <hr />
 
