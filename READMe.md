@@ -66,13 +66,6 @@ Cybersecurity Diploma · UNAM (2026)</p>
 
 <h2>Selected work</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&repos=charlyrmz%2Fmetrobus_ELT_cdmx%2Ccharlyrmz%2FProyecto-ETL-CSV-a-BigQuery&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&repos=charlyrmz%2Fmetrobus_ELT_cdmx%2Ccharlyrmz%2FProyecto-ETL-CSV-a-BigQuery&v=recruiter-projects-1&mode=dark" width="70%" alt="Carlos Isaac Ramírez Santamaría selected projects" />
-</picture>
-</p>
-
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
@@ -127,15 +120,6 @@ Cybersecurity Diploma · UNAM (2026)</p>
 <td width="25%" valign="top"><h3>Learning now</h3><p>Airflow, Spark, Databricks, GCP, AWS</p></td>
 </tr>
 </table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=charlyrmz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F72876472%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Carlos Isaac Ramírez Santamaría contribution activity" />
-</picture>
-</p>
 
 <hr />
 
