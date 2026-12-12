@@ -91,9 +91,9 @@ Cybersecurity Diploma · UNAM (2026)</p>
 <tr>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/charlyrmz/weather_etl_cdmx">Weather ETL CDMX</a></h3>
-<p>ETL pipeline that pulls current weather for five zones of Mexico City and its metro area from the OpenWeatherMap API, cleans and normalizes it, and loads it into PostgreSQL running in Docker. Parameterized SQL with psycopg2, plus integration tests against a real PostgreSQL in CI.</p>
+<p>ETL pipeline that pulls current weather for five Mexico City zones from the OpenWeatherMap API every hour, cleans it, and loads it into PostgreSQL on Neon via scheduled GitHub Actions. Idempotent SQL with psycopg2, a run audit log, and integration tests against a real PostgreSQL in CI.</p>
 <p><img src="https://img.shields.io/badge/FOCUS-ETL%20%7C%20POSTGRESQL-161B22?style=for-the-badge&labelColor=F97316" alt="Focus: ETL, PostgreSQL" /></p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black" alt="Neon" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /></p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/charlyrmz/agent-map-claude">agent-map-claude</a></h3>
